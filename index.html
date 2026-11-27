@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northstar Learning Center</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Northstar<span>Learning Center</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">LEARN • CREATE • GROW</p>
+        <h1>Build skills for a brighter future.</h1>
+        <p>Discover practical learning experiences that help students prepare for what's next.</p>
+        <a class="button" href="#programs">Explore our programs</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">WELCOME</p>
+      <h2>Learning that moves you forward</h2>
+      <p class="section-intro">Northstar Learning Center is a sample school website. Use it to practice editing content, styling a page, and adding JavaScript interactions.</p>
+    </section>
+
+    <section class="section programs" id="programs">
+      <p class="eyebrow">WHAT WE OFFER</p>
+      <h2>Featured programs</h2>
+      <div class="card-grid">
+        <article class="program-card">
+          <div class="card-icon">💻</div>
+          <h3>Information Technology</h3>
+          <p>Explore programming, computer systems, networking, and digital tools.</p>
+        </article>
+        <article class="program-card">
+          <div class="card-icon">🔐</div>
+          <h3>Cybersecurity</h3>
+          <p>Learn the foundations of protecting devices, data, and online services.</p>
+        </article>
+        <article class="program-card">
+          <div class="card-icon">☁️</div>
+          <h3>Cloud Computing</h3>
+          <p>Understand virtual machines, cloud platforms, and modern infrastructure.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div>
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Have a question?</h2>
+        <p>Send a sample message using the form. This demo does not send data to a server.</p>
+      </div>
+      <form id="contactForm">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+        <button class="button" type="submit">Send message</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Northstar Learning Center. Sample practice website.</p>
+  </footer>
+</body>
+</html>
